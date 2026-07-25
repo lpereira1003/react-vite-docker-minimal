@@ -84,10 +84,7 @@ El `Dockerfile` utiliza dos etapas:
 - **Etapa de compilación:** usa `node:22-alpine`, instala dependencias con `npm ci` y genera la versión de producción con `npm run build`.
 - **Etapa final:** usa `nginx:alpine` y copia el contenido de `dist` hacia `/usr/share/nginx/html` para servir la aplicación en el puerto `80`.
 
-## Captura de pantalla
-
-![Aplicación ejecutándose en Docker](docs/captura-aplicacion.png)
 
 ## Autor
 
-Luis Antonio Pereira Martínez.
+Luis Pereira.
