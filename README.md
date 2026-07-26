@@ -49,6 +49,8 @@ docker build -t react-vite-docker-minimal .
 docker run --rm -p 8080:80 --name react-vite-docker-minimal react-vite-docker-minimal
 ```
 
+> **Nota:** Se utiliza la opción `--rm` para que Docker elimine automáticamente el contenedor cuando este finalice. Es una práctica útil para pruebas y ejecuciones temporales.
+
 ## URL de acceso
 
 Abrir en el navegador:
